@@ -6,6 +6,8 @@
 - `develop`: 다음 출시 버전을 대비하여 개발하는 브랜치입니다.
 - `feat`: 개별 기능 개발 브랜치입니다. 
 
+![image](https://github.com/dnd-side-project/dnd-10th-2-backend/assets/78211281/d5bd35c9-fdf7-4bf7-8dc3-55cc57d3a880)
+
 ## 🚀 작업 흐름
 
 1. **`feat` 브랜치 : 기능 개발**
@@ -25,5 +27,3 @@
 
 4. **출시 (`main` 브랜치)**
     - 버전 태그가 커밋에 존재하는 경우, 라이브 서버에 배포되어 실제 Product로 출시됩니다.
-
-![image](https://github.com/dnd-side-project/dnd-10th-2-backend/assets/78211281/d5bd35c9-fdf7-4bf7-8dc3-55cc57d3a880)
