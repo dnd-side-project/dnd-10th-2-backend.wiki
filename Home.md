@@ -12,7 +12,7 @@
 ### 🛠️ [설치 및 설정 가이드](Installation-and-Setup-Guide.md)
 
 ### 📝 컨벤션
-  - 💻 [코딩 컨벤션](https://github.com/dnd-side-project/dnd-10th-2-backend/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
+#### 💻 [코딩 컨벤션](https://github.com/dnd-side-project/dnd-10th-2-backend/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
     - 📐 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
     - 🌱 [Spring 프레임워크 네이밍 컨벤션](https://github.com/dnd-side-project/dnd-10th-2-backend/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98-%7C-%08Spring-%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EA%B7%9C%EC%B9%99)
   - 🔄 [Git 커밋 컨벤션](https://github.com/dnd-side-project/dnd-10th-2-backend/wiki/Git-Commit-Convention)
