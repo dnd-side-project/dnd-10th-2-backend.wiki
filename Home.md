@@ -8,13 +8,13 @@
 
 ### 📘 [프로젝트 개요 및 설명](Project-Overview-and-Description.md)
 ### 🛠️ [설치 및 설정 가이드](Installation-and-Setup-Guide.md)
-- 💻 [코딩 컨벤션](Coding-Conventions.md)
+### 💻 [코딩 컨벤션](Coding-Conventions.md)
   - 📐 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
   - 🌱 Spring 프레임워크 네이밍 컨벤션
-- 📖 [API 문서](API-Documentation.md)
-- ❓ [FAQs](FAQs.md)
-- 🗓️ [개발 일정 및 마일스톤](Development-Schedule-and-Milestones.md)
-- 👥 [팀원 및 역할](Team-Members-and-Roles.md)
+### 📖 [API 문서](API-Documentation.md)
+### ❓ [FAQs](FAQs.md)
+### 🗓️ [개발 일정 및 마일스톤](Development-Schedule-and-Milestones.md)
+### 👥 [팀원 및 역할](Team-Members-and-Roles.md)
 
 ## ℹ️ 추가 정보
 더 많은 정보와 자세한 내용은 각 페이지의 링크를 참조해주세요.
