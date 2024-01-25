@@ -3,8 +3,8 @@
 ## 🎯 전체 구조
 
 - `main`: 라이브 서버에 Product로 출시되는 브랜치입니다.
-- `develop`: 다음 출시 버전을 대비하여 개발하는 브랜치입니다. (후에 `main` 브랜치에 merge)
-- `feat`: 개별 기능 개발 브랜치입니다. (후에 `develop` 브랜치에 merge)
+- `develop`: 다음 출시 버전을 대비하여 개발하는 브랜치입니다.
+- `feat`: 개별 기능 개발 브랜치입니다. 
 
 ![image](https://github.com/dnd-side-project/dnd-10th-2-backend/assets/78211281/d5bd35c9-fdf7-4bf7-8dc3-55cc57d3a880)
 
