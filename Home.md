@@ -14,7 +14,7 @@
 ### 🛠️ [설치 및 설정 가이드](Installation-and-Setup-Guide.md)
 ### 💻 [코딩 컨벤션](Coding-Conventions.md)
   - 📐 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
-  - 🌱 Spring 프레임워크 네이밍 컨벤션
+  - 🌱 [Spring 프레임워크 네이밍 컨벤션](Spring-Framework-Naming-Conventions.md)
 ### 📖 [API 문서](API-Documentation.md)
 ### ❓ [FAQs](FAQs.md)
 ### 🗓️ [개발 일정 및 마일스톤](Development-Schedule-and-Milestones.md)
