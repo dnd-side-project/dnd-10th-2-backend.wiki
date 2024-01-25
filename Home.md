@@ -6,8 +6,8 @@
 
 ## 📚 목차
 
-- 📘 [프로젝트 개요 및 설명](Project-Overview-and-Description.md)
-- 🛠️ [설치 및 설정 가이드](Installation-and-Setup-Guide.md)
+### 📘 [프로젝트 개요 및 설명](Project-Overview-and-Description.md)
+### 🛠️ [설치 및 설정 가이드](Installation-and-Setup-Guide.md)
 - 💻 [코딩 컨벤션](Coding-Conventions.md)
   - 📐 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
   - 🌱 Spring 프레임워크 네이밍 컨벤션
