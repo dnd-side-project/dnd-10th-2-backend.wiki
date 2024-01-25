@@ -15,7 +15,7 @@ Google의 [Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 
 팀에서 정한 Spring 프레임워크의 맞춤형 네이밍 규칙을 채택하고 있습니다.
 
-자세한 내용은 [Wiki - Spring Naming Convention](https://github.com/dnd-side-project/dnd-10th-2-backend/wiki/Spring-Framework-Naming-Conventions.md)에서 확인하실 수 있습니다.
+자세한 내용은 [Spring 프레임워크 네이밍 컨벤션](https://github.com/dnd-side-project/dnd-10th-2-backend/wiki/Spring-Framework-Naming-Conventions.md)에서 확인하실 수 있습니다.
 
 <br/>
 
