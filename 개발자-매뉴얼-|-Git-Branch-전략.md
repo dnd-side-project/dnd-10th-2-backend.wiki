@@ -27,3 +27,8 @@
             1. 배포할 준비가 완료되면 `dev` 에서 `main` 으로 PR 합니다.
             2. **Testing**을 수행하고 이상이 없으면, `main`로 merge를 승인합니다.
             3. `버전 태그`가 커밋에 존재하는 경우, `main` 을 바탕으로 **Production**를 진행합니다.
+
+## 🔒 Branch Protection 규칙
+- `main` 및 `dev` 브랜치에 다음과 같은 규칙을 적용했습니다:
+    - **Pull Request 필요**: Merge 전에 최소 1명의 Approve가 필요합니다.
+    - **설정 우회 불가**: 관리자 권한이 있어도 규칙을 지켜야 합니다.
