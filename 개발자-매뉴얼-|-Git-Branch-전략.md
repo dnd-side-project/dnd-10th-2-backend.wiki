@@ -1,29 +1,29 @@
 # 🌿 Git Branch 전략
 
 ## 🎯 전체 구조
-
-- `main`: 라이브 서버에 Product로 출시되는 브랜치입니다.
-- `develop`: 다음 출시 버전을 대비하여 개발하는 브랜치입니다.
-- `feat`: 개별 기능 개발 브랜치입니다.
+- **`main`**
+    - **대외적인 공개를 목표**로 합니다
+    - 언제든지 즉시 **배포(Production)**가 가능한 상태여야 합니다.
+- **`dev`**
+    - 다음 버전 출시를 준비합니다.
+    - 실행 가능한 코드 단위이어야 합니다.
+    - dev 브랜치로 들어오는 **모든 코드는 리뷰를** 거치게 됩니다.
+- **`feat`**
+    - 기능 단위로 개발을 진행하는 브랜치입니다.
+    - **브랜치 네이밍**은 아래 양식을 지켜주세요 🙏
+        - `feat/{기능 이름}`
+        - ex) `feat/modeling`, `feat/eda`, `feat/preprocess`
 
 ![image](https://github.com/dnd-side-project/dnd-10th-2-backend/assets/78211281/d5bd35c9-fdf7-4bf7-8dc3-55cc57d3a880)
 
 ## 🚀 작업 흐름
-
-1. **`feat` 브랜치 : 기능 개발**
-    - `develop` 브랜치에서 분기하여 `feat` 브랜치를 생성합니다 (예: `feat/new-login`).
-    - 각 기능 단위별로 작업을 진행합니다.
-    - Pull Request (PR) 및 코드 리뷰를 수행합니다.
-    - Testing과 Formatting은 자동화되어 수행됩니다.
-
-2. **`develop` 브랜치: 개발 완료**
-    - `feat` 브랜치의 개발이 완료되면 `develop` 브랜치로 merge합니다.
-    - 개발 중인 다음 버전의 기능들이 `develop` 브랜치에 모입니다.
-
-3. **`main` 브랜치: 출시 준비**
-    - 배포할 준비가 되면 `develop` 브랜치에서 `main` 브랜치로 PR을 수행합니다.
-    - `main` 브랜치로의 merge는 다음 버전 출시 준비를 의미합니다.
-    - `버전 태그`가 커밋에 존재하지 않는 경우, 실제 출시는 진행되지 않습니다.
-
-4. **`main` 브랜치: 출시**
-    - `버전 태그`가 커밋에 존재하는 경우, 라이브 서버에 배포되어 실제 Product로 출시됩니다.
+- **아래 순서와 같이** 작업이 진행됩니다.
+    - **`feat` → PR(코드 리뷰) → `dev` → Testing → `main` → Production**
+        - **`feat` → PR(코드 리뷰)  → `dev`**
+            1. `feat` 에서 각 기능 개발을 수행합니다.
+            2. 완성된 기능은 `dev` 로 PR 합니다.
+            3. PR에 배정된 **코드 리뷰**가 완료되면, `dev`로 merge를 승인합니다.
+        - **`dev` → Testing → `main` → Production**
+            1. 배포할 준비가 완료되면 `dev` 에서 `main` 으로 PR 합니다.
+            2. **Testing**을 수행하고 이상이 없으면, `main`로 merge를 승인합니다.
+            3. `버전 태그`가 커밋에 존재하는 경우, `main` 을 바탕으로 **Production**를 진행합니다.
