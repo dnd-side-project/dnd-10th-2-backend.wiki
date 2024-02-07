@@ -21,7 +21,7 @@
 ###
 
 ### 📖 [API 문서](https://pewter-wall-e50.notion.site/API-0f333c38fbc241ecbe9a80a0847f3149?pvs=4)
-### 📖 [ERD](ERD.md)
+### 🗂️ [ERD](ERD.md)
 ### ❓ [FAQs](FAQs.md)
 ### 🗓️ [개발 일정 및 마일스톤](Development-Schedule-and-Milestones.md)
 ### 👥 [팀원 및 역할](Team-Members-and-Roles.md)
