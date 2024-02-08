@@ -20,7 +20,7 @@
 
 ###
 
-### 🗂️ [ERD](ERD.md)
+### 🗂️ [ERD](개발자 매뉴얼 | ERD.md)
 ### 📖 [API 문서](https://pewter-wall-e50.notion.site/API-0f333c38fbc241ecbe9a80a0847f3149?pvs=4)
 ### ❓ [FAQs](FAQs.md)
 ### 🗓️ [개발 일정 및 마일스톤](Development-Schedule-and-Milestones.md)
